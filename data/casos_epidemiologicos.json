@@ -1,0 +1,2375 @@
+[{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbe5"
+  },
+  "region": "AMAZONAS",
+  "anio": 2021,
+  "total_casos": 2369,
+  "casos_se15": 629,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2655128746306458,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016296",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbe6"
+  },
+  "region": "AMAZONAS",
+  "anio": 2022,
+  "total_casos": 3575,
+  "casos_se15": 559,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1563636363636363,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016433",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbe7"
+  },
+  "region": "AMAZONAS",
+  "anio": 2023,
+  "total_casos": 3271,
+  "casos_se15": 1256,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3839804341180067,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016530",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbe8"
+  },
+  "region": "AMAZONAS",
+  "anio": 2024,
+  "total_casos": 1517,
+  "casos_se15": 617,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4067237969676994,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016618",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbe9"
+  },
+  "region": "AMAZONAS",
+  "anio": 2025,
+  "total_casos": 1983,
+  "casos_se15": 936,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4720121028744327,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016705",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbea"
+  },
+  "region": "ANCASH",
+  "anio": 2021,
+  "total_casos": 28,
+  "casos_se15": 2,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0714285714285714,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016787",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbeb"
+  },
+  "region": "ANCASH",
+  "anio": 2022,
+  "total_casos": 2145,
+  "casos_se15": 1457,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6792540792540792,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016871",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbec"
+  },
+  "region": "ANCASH",
+  "anio": 2023,
+  "total_casos": 11658,
+  "casos_se15": 17,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0014582261108251,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.016955",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbed"
+  },
+  "region": "ANCASH",
+  "anio": 2024,
+  "total_casos": 18789,
+  "casos_se15": 14513,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7724200329980307,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017045",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbee"
+  },
+  "region": "ANCASH",
+  "anio": 2025,
+  "total_casos": 19,
+  "casos_se15": 14,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7368421052631579,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017136",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbef"
+  },
+  "region": "APURIMAC",
+  "anio": 2021,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017224",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf0"
+  },
+  "region": "APURIMAC",
+  "anio": 2022,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017380",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf1"
+  },
+  "region": "APURIMAC",
+  "anio": 2023,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017553",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf2"
+  },
+  "region": "APURIMAC",
+  "anio": 2024,
+  "total_casos": 11,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017723",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf3"
+  },
+  "region": "APURIMAC",
+  "anio": 2025,
+  "total_casos": 2,
+  "casos_se15": 2,
+  "anio_parcial": false,
+  "early_season_ratio": 1,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.017870",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf4"
+  },
+  "region": "AREQUIPA",
+  "anio": 2021,
+  "total_casos": 7,
+  "casos_se15": 5,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7142857142857143,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018008",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf5"
+  },
+  "region": "AREQUIPA",
+  "anio": 2022,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018136",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf6"
+  },
+  "region": "AREQUIPA",
+  "anio": 2023,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018261",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf7"
+  },
+  "region": "AREQUIPA",
+  "anio": 2024,
+  "total_casos": 21,
+  "casos_se15": 4,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1904761904761904,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018387",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf8"
+  },
+  "region": "AREQUIPA",
+  "anio": 2025,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018519",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbf9"
+  },
+  "region": "AYACUCHO",
+  "anio": 2021,
+  "total_casos": 1663,
+  "casos_se15": 883,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5309681298857486,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018652",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbfa"
+  },
+  "region": "AYACUCHO",
+  "anio": 2022,
+  "total_casos": 782,
+  "casos_se15": 311,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3976982097186701,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018779",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbfb"
+  },
+  "region": "AYACUCHO",
+  "anio": 2023,
+  "total_casos": 695,
+  "casos_se15": 378,
+  "anio_parcial": false,
+  "early_season_ratio": 0.543884892086331,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.018899",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbfc"
+  },
+  "region": "AYACUCHO",
+  "anio": 2024,
+  "total_casos": 362,
+  "casos_se15": 178,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4917127071823204,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019016",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbfd"
+  },
+  "region": "AYACUCHO",
+  "anio": 2025,
+  "total_casos": 39,
+  "casos_se15": 19,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4871794871794871,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019208",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbfe"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2021,
+  "total_casos": 4015,
+  "casos_se15": 712,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1773349937733499,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019388",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfbff"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2022,
+  "total_casos": 3639,
+  "casos_se15": 1787,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4910689749931299,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019467",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc00"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2023,
+  "total_casos": 7451,
+  "casos_se15": 2148,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2882834518856529,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019524",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc01"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2024,
+  "total_casos": 2850,
+  "casos_se15": 1041,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3652631578947368,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019572",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc02"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2025,
+  "total_casos": 6304,
+  "casos_se15": 3041,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4823921319796954,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019616",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc03"
+  },
+  "region": "CALLAO",
+  "anio": 2021,
+  "total_casos": 9,
+  "casos_se15": 9,
+  "anio_parcial": false,
+  "early_season_ratio": 1,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019658",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc04"
+  },
+  "region": "CALLAO",
+  "anio": 2022,
+  "total_casos": 8,
+  "casos_se15": 1,
+  "anio_parcial": false,
+  "early_season_ratio": 0.125,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019708",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc05"
+  },
+  "region": "CALLAO",
+  "anio": 2023,
+  "total_casos": 2356,
+  "casos_se15": 94,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0398981324278438,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019750",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc06"
+  },
+  "region": "CALLAO",
+  "anio": 2024,
+  "total_casos": 5756,
+  "casos_se15": 3458,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6007644197359278,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019792",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc07"
+  },
+  "region": "CALLAO",
+  "anio": 2025,
+  "total_casos": 86,
+  "casos_se15": 66,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7674418604651163,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019833",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc08"
+  },
+  "region": "CUSCO",
+  "anio": 2021,
+  "total_casos": 1982,
+  "casos_se15": 822,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4147325933400605,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019874",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc09"
+  },
+  "region": "CUSCO",
+  "anio": 2022,
+  "total_casos": 3687,
+  "casos_se15": 1802,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4887442365066449,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019915",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0a"
+  },
+  "region": "CUSCO",
+  "anio": 2023,
+  "total_casos": 2630,
+  "casos_se15": 1379,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5243346007604562,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019955",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0b"
+  },
+  "region": "CUSCO",
+  "anio": 2024,
+  "total_casos": 2104,
+  "casos_se15": 1388,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6596958174904943,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.019998",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0c"
+  },
+  "region": "CUSCO",
+  "anio": 2025,
+  "total_casos": 547,
+  "casos_se15": 367,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6709323583180987,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020038",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0d"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2021,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020079",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0e"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2022,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020119",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc0f"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2023,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020160",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc10"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2024,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020201",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc11"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2025,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020243",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc12"
+  },
+  "region": "HUANUCO",
+  "anio": 2021,
+  "total_casos": 2811,
+  "casos_se15": 1460,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5193881181074351,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020282",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc13"
+  },
+  "region": "HUANUCO",
+  "anio": 2022,
+  "total_casos": 1580,
+  "casos_se15": 620,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3924050632911392,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020321",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc14"
+  },
+  "region": "HUANUCO",
+  "anio": 2023,
+  "total_casos": 2298,
+  "casos_se15": 1494,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6501305483028721,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020359",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc15"
+  },
+  "region": "HUANUCO",
+  "anio": 2024,
+  "total_casos": 775,
+  "casos_se15": 279,
+  "anio_parcial": false,
+  "early_season_ratio": 0.36,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020398",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc16"
+  },
+  "region": "HUANUCO",
+  "anio": 2025,
+  "total_casos": 518,
+  "casos_se15": 182,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3513513513513513,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020436",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc17"
+  },
+  "region": "ICA",
+  "anio": 2021,
+  "total_casos": 4208,
+  "casos_se15": 2425,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5762832699619772,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020475",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc18"
+  },
+  "region": "ICA",
+  "anio": 2022,
+  "total_casos": 5084,
+  "casos_se15": 1757,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3455940204563336,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020514",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc19"
+  },
+  "region": "ICA",
+  "anio": 2023,
+  "total_casos": 16889,
+  "casos_se15": 2649,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1568476523180768,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020554",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1a"
+  },
+  "region": "ICA",
+  "anio": 2024,
+  "total_casos": 30407,
+  "casos_se15": 22033,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7246028874930115,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020597",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1b"
+  },
+  "region": "ICA",
+  "anio": 2025,
+  "total_casos": 512,
+  "casos_se15": 173,
+  "anio_parcial": false,
+  "early_season_ratio": 0.337890625,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020638",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1c"
+  },
+  "region": "JUNIN",
+  "anio": 2021,
+  "total_casos": 5090,
+  "casos_se15": 1456,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2860510805500982,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020680",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1d"
+  },
+  "region": "JUNIN",
+  "anio": 2022,
+  "total_casos": 4157,
+  "casos_se15": 1246,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2997353860957421,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020725",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1e"
+  },
+  "region": "JUNIN",
+  "anio": 2023,
+  "total_casos": 3580,
+  "casos_se15": 1782,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4977653631284916,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020769",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc1f"
+  },
+  "region": "JUNIN",
+  "anio": 2024,
+  "total_casos": 3331,
+  "casos_se15": 1645,
+  "anio_parcial": false,
+  "early_season_ratio": 0.493845691984389,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020812",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc20"
+  },
+  "region": "JUNIN",
+  "anio": 2025,
+  "total_casos": 1687,
+  "casos_se15": 886,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5251926496739775,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020853",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc21"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2021,
+  "total_casos": 262,
+  "casos_se15": 122,
+  "anio_parcial": false,
+  "early_season_ratio": 0.465648854961832,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020895",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc22"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2022,
+  "total_casos": 162,
+  "casos_se15": 24,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1481481481481481,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.020963",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc23"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2023,
+  "total_casos": 26502,
+  "casos_se15": 651,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0245641838351822,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021011",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc24"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2024,
+  "total_casos": 49931,
+  "casos_se15": 36663,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7342732971500671,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021055",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc25"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2025,
+  "total_casos": 208,
+  "casos_se15": 136,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6538461538461539,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021098",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc26"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2021,
+  "total_casos": 843,
+  "casos_se15": 90,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1067615658362989,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021143",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc27"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2022,
+  "total_casos": 2386,
+  "casos_se15": 1224,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5129924559932942,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021186",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc28"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2023,
+  "total_casos": 31460,
+  "casos_se15": 2895,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0920216147488874,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021228",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc29"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2024,
+  "total_casos": 9305,
+  "casos_se15": 6473,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6956475013433637,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021268",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2a"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2025,
+  "total_casos": 678,
+  "casos_se15": 261,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3849557522123893,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021310",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2b"
+  },
+  "region": "LIMA",
+  "anio": 2021,
+  "total_casos": 1190,
+  "casos_se15": 634,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5327731092436975,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021354",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2c"
+  },
+  "region": "LIMA",
+  "anio": 2022,
+  "total_casos": 938,
+  "casos_se15": 392,
+  "anio_parcial": false,
+  "early_season_ratio": 0.417910447761194,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021398",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2d"
+  },
+  "region": "LIMA",
+  "anio": 2023,
+  "total_casos": 30735,
+  "casos_se15": 1703,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0554091426712217,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021443",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2e"
+  },
+  "region": "LIMA",
+  "anio": 2024,
+  "total_casos": 87864,
+  "casos_se15": 43090,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4904170081034326,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021487",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc2f"
+  },
+  "region": "LIMA",
+  "anio": 2025,
+  "total_casos": 1660,
+  "casos_se15": 792,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4771084337349398,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021531",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc30"
+  },
+  "region": "LORETO",
+  "anio": 2021,
+  "total_casos": 5115,
+  "casos_se15": 2146,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4195503421309873,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021582",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc31"
+  },
+  "region": "LORETO",
+  "anio": 2022,
+  "total_casos": 8926,
+  "casos_se15": 2665,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2985659870042572,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021628",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc32"
+  },
+  "region": "LORETO",
+  "anio": 2023,
+  "total_casos": 6582,
+  "casos_se15": 4305,
+  "anio_parcial": false,
+  "early_season_ratio": 0.654056517775752,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021679",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc33"
+  },
+  "region": "LORETO",
+  "anio": 2024,
+  "total_casos": 7996,
+  "casos_se15": 1963,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2454977488744372,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021722",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc34"
+  },
+  "region": "LORETO",
+  "anio": 2025,
+  "total_casos": 6112,
+  "casos_se15": 3943,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6451243455497382,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021765",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc35"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2021,
+  "total_casos": 1333,
+  "casos_se15": 768,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5761440360090022,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021809",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc36"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2022,
+  "total_casos": 3641,
+  "casos_se15": 1636,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4493271079373798,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021851",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc37"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2023,
+  "total_casos": 1853,
+  "casos_se15": 1539,
+  "anio_parcial": false,
+  "early_season_ratio": 0.8305450620615219,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021893",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc38"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2024,
+  "total_casos": 505,
+  "casos_se15": 249,
+  "anio_parcial": false,
+  "early_season_ratio": 0.493069306930693,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021934",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc39"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2025,
+  "total_casos": 322,
+  "casos_se15": 157,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4875776397515527,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.021980",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3a"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2021,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022023",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3b"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2022,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022066",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3c"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2023,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022107",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3d"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2024,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022148",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3e"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2025,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022189",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc3f"
+  },
+  "region": "PASCO",
+  "anio": 2021,
+  "total_casos": 616,
+  "casos_se15": 184,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2987012987012987,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022231",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc40"
+  },
+  "region": "PASCO",
+  "anio": 2022,
+  "total_casos": 496,
+  "casos_se15": 354,
+  "anio_parcial": false,
+  "early_season_ratio": 0.7137096774193549,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022272",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc41"
+  },
+  "region": "PASCO",
+  "anio": 2023,
+  "total_casos": 1156,
+  "casos_se15": 137,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1185121107266436,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022311",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc42"
+  },
+  "region": "PASCO",
+  "anio": 2024,
+  "total_casos": 683,
+  "casos_se15": 375,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5490483162518301,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022354",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc43"
+  },
+  "region": "PASCO",
+  "anio": 2025,
+  "total_casos": 101,
+  "casos_se15": 33,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3267326732673267,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022394",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc44"
+  },
+  "region": "PIURA",
+  "anio": 2021,
+  "total_casos": 4072,
+  "casos_se15": 408,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1001964636542239,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022443",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc45"
+  },
+  "region": "PIURA",
+  "anio": 2022,
+  "total_casos": 12150,
+  "casos_se15": 5571,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4585185185185185,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022482",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc46"
+  },
+  "region": "PIURA",
+  "anio": 2023,
+  "total_casos": 79304,
+  "casos_se15": 9784,
+  "anio_parcial": false,
+  "early_season_ratio": 0.1233733481287198,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022523",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc47"
+  },
+  "region": "PIURA",
+  "anio": 2024,
+  "total_casos": 32246,
+  "casos_se15": 20422,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6333188612541091,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022564",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc48"
+  },
+  "region": "PIURA",
+  "anio": 2025,
+  "total_casos": 1117,
+  "casos_se15": 691,
+  "anio_parcial": false,
+  "early_season_ratio": 0.6186213070725156,
+  "nivel_endemico": 4,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022607",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc49"
+  },
+  "region": "PUNO",
+  "anio": 2021,
+  "total_casos": 51,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022648",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4a"
+  },
+  "region": "PUNO",
+  "anio": 2022,
+  "total_casos": 25,
+  "casos_se15": 12,
+  "anio_parcial": false,
+  "early_season_ratio": 0.48,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022694",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4b"
+  },
+  "region": "PUNO",
+  "anio": 2023,
+  "total_casos": 267,
+  "casos_se15": 100,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3745318352059925,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022736",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4c"
+  },
+  "region": "PUNO",
+  "anio": 2024,
+  "total_casos": 201,
+  "casos_se15": 177,
+  "anio_parcial": false,
+  "early_season_ratio": 0.8805970149253731,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022780",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4d"
+  },
+  "region": "PUNO",
+  "anio": 2025,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 1,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022822",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4e"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2021,
+  "total_casos": 4532,
+  "casos_se15": 1721,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3797440423654016,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022867",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc4f"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2022,
+  "total_casos": 4270,
+  "casos_se15": 1536,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3597189695550351,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022917",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc50"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2023,
+  "total_casos": 6890,
+  "casos_se15": 2354,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3416545718432511,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.022970",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc51"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2024,
+  "total_casos": 10870,
+  "casos_se15": 3337,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3069917203311867,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023017",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc52"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2025,
+  "total_casos": 11867,
+  "casos_se15": 6750,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5688042470717115,
+  "nivel_endemico": 3,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023060",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc53"
+  },
+  "region": "TACNA",
+  "anio": 2021,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023101",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc54"
+  },
+  "region": "TACNA",
+  "anio": 2022,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023144",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc55"
+  },
+  "region": "TACNA",
+  "anio": 2023,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023184",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc56"
+  },
+  "region": "TACNA",
+  "anio": 2024,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023226",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc57"
+  },
+  "region": "TACNA",
+  "anio": 2025,
+  "total_casos": 0,
+  "casos_se15": 0,
+  "anio_parcial": false,
+  "early_season_ratio": 0,
+  "nivel_endemico": 0,
+  "reporting_confidence": "low",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023270",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc58"
+  },
+  "region": "TUMBES",
+  "anio": 2021,
+  "total_casos": 1455,
+  "casos_se15": 770,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5292096219931272,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023312",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc59"
+  },
+  "region": "TUMBES",
+  "anio": 2022,
+  "total_casos": 723,
+  "casos_se15": 427,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5905947441217151,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023355",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5a"
+  },
+  "region": "TUMBES",
+  "anio": 2023,
+  "total_casos": 12890,
+  "casos_se15": 582,
+  "anio_parcial": false,
+  "early_season_ratio": 0.0451512800620636,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023395",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5b"
+  },
+  "region": "TUMBES",
+  "anio": 2024,
+  "total_casos": 5267,
+  "casos_se15": 3127,
+  "anio_parcial": false,
+  "early_season_ratio": 0.593696601480919,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023436",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5c"
+  },
+  "region": "TUMBES",
+  "anio": 2025,
+  "total_casos": 1061,
+  "casos_se15": 511,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4816211121583412,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023476",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5d"
+  },
+  "region": "UCAYALI",
+  "anio": 2021,
+  "total_casos": 3140,
+  "casos_se15": 1066,
+  "anio_parcial": false,
+  "early_season_ratio": 0.3394904458598726,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023520",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5e"
+  },
+  "region": "UCAYALI",
+  "anio": 2022,
+  "total_casos": 4842,
+  "casos_se15": 2068,
+  "anio_parcial": false,
+  "early_season_ratio": 0.4270962412226353,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023565",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc5f"
+  },
+  "region": "UCAYALI",
+  "anio": 2023,
+  "total_casos": 8174,
+  "casos_se15": 4845,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5927330560313188,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023609",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc60"
+  },
+  "region": "UCAYALI",
+  "anio": 2024,
+  "total_casos": 740,
+  "casos_se15": 395,
+  "anio_parcial": false,
+  "early_season_ratio": 0.5337837837837838,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023652",
+    "capa_lakehouse": "silver"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d569e1b2e18069ebfc61"
+  },
+  "region": "UCAYALI",
+  "anio": 2025,
+  "total_casos": 1029,
+  "casos_se15": 213,
+  "anio_parcial": false,
+  "early_season_ratio": 0.2069970845481049,
+  "nivel_endemico": 2,
+  "reporting_confidence": "high",
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "sistema": "NOTI-SP",
+    "fecha_ingesta": "2026-05-22T17:15:05.023693",
+    "capa_lakehouse": "silver"
+  }
+}]

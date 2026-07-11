@@ -1,0 +1,575 @@
+[{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc62"
+  },
+  "region": "SAN MARTIN",
+  "promedio_anual": 7685.8,
+  "pico_historico": 11867,
+  "nivel_nombre": "Alta endemia",
+  "cv_pct": 41.09,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 4532,
+    "2022": 4270,
+    "2023": 6890,
+    "2024": 10870,
+    "2025": 11867
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.981815",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc63"
+  },
+  "region": "UCAYALI",
+  "promedio_anual": 3585,
+  "pico_historico": 8174,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 76.35,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 3140,
+    "2022": 4842,
+    "2023": 8174,
+    "2024": 740,
+    "2025": 1029
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.981944",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc64"
+  },
+  "region": "PIURA",
+  "promedio_anual": 25777.8,
+  "pico_historico": 79304,
+  "nivel_nombre": "Hiperendémica",
+  "cv_pct": 112.06,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 4072,
+    "2022": 12150,
+    "2023": 79304,
+    "2024": 32246,
+    "2025": 1117
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982023",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc65"
+  },
+  "region": "LORETO",
+  "promedio_anual": 6946.2,
+  "pico_historico": 8926,
+  "nivel_nombre": "Alta endemia",
+  "cv_pct": 19.53,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 5115,
+    "2022": 8926,
+    "2023": 6582,
+    "2024": 7996,
+    "2025": 6112
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982094",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc66"
+  },
+  "region": "LIMA",
+  "promedio_anual": 24477.4,
+  "pico_historico": 87864,
+  "nivel_nombre": "Hiperendémica",
+  "cv_pct": 137.62,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 1190,
+    "2022": 938,
+    "2023": 30735,
+    "2024": 87864,
+    "2025": 1660
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982156",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc67"
+  },
+  "region": "AMAZONAS",
+  "promedio_anual": 2543,
+  "pico_historico": 3575,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 30.42,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 2369,
+    "2022": 3575,
+    "2023": 3271,
+    "2024": 1517,
+    "2025": 1983
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982211",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc68"
+  },
+  "region": "MADRE DE DIOS",
+  "promedio_anual": 1530.8,
+  "pico_historico": 3641,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 77.9,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 1333,
+    "2022": 3641,
+    "2023": 1853,
+    "2024": 505,
+    "2025": 322
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982265",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc69"
+  },
+  "region": "LA LIBERTAD",
+  "promedio_anual": 15413,
+  "pico_historico": 49931,
+  "nivel_nombre": "Hiperendémica",
+  "cv_pct": 130.01,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 262,
+    "2022": 162,
+    "2023": 26502,
+    "2024": 49931,
+    "2025": 208
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982318",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6a"
+  },
+  "region": "JUNIN",
+  "promedio_anual": 3569,
+  "pico_historico": 5090,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 31.35,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 5090,
+    "2022": 4157,
+    "2023": 3580,
+    "2024": 3331,
+    "2025": 1687
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982369",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6b"
+  },
+  "region": "TUMBES",
+  "promedio_anual": 4279.2,
+  "pico_historico": 12890,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 107.65,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 1455,
+    "2022": 723,
+    "2023": 12890,
+    "2024": 5267,
+    "2025": 1061
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982453",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6c"
+  },
+  "region": "LAMBAYEQUE",
+  "promedio_anual": 8934.4,
+  "pico_historico": 31460,
+  "nivel_nombre": "Alta endemia",
+  "cv_pct": 130.92,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 843,
+    "2022": 2386,
+    "2023": 31460,
+    "2024": 9305,
+    "2025": 678
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982509",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6d"
+  },
+  "region": "HUANUCO",
+  "promedio_anual": 1596.4,
+  "pico_historico": 2811,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 54.65,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 2811,
+    "2022": 1580,
+    "2023": 2298,
+    "2024": 775,
+    "2025": 518
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982564",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6e"
+  },
+  "region": "CAJAMARCA",
+  "promedio_anual": 4851.8,
+  "pico_historico": 7451,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 35.75,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 4015,
+    "2022": 3639,
+    "2023": 7451,
+    "2024": 2850,
+    "2025": 6304
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982616",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc6f"
+  },
+  "region": "CUSCO",
+  "promedio_anual": 2190,
+  "pico_historico": 3687,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 46.5,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 1982,
+    "2022": 3687,
+    "2023": 2630,
+    "2024": 2104,
+    "2025": 547
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982667",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc70"
+  },
+  "region": "ICA",
+  "promedio_anual": 11420,
+  "pico_historico": 30407,
+  "nivel_nombre": "Alta endemia",
+  "cv_pct": 96.05,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 4208,
+    "2022": 5084,
+    "2023": 16889,
+    "2024": 30407,
+    "2025": 512
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982718",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc71"
+  },
+  "region": "CALLAO",
+  "promedio_anual": 1643,
+  "pico_historico": 5756,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 136.62,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 9,
+    "2022": 8,
+    "2023": 2356,
+    "2024": 5756,
+    "2025": 86
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982768",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc72"
+  },
+  "region": "PASCO",
+  "promedio_anual": 610.4,
+  "pico_historico": 1156,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 55.58,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 616,
+    "2022": 496,
+    "2023": 1156,
+    "2024": 683,
+    "2025": 101
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982819",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc73"
+  },
+  "region": "AYACUCHO",
+  "promedio_anual": 708.2,
+  "pico_historico": 1663,
+  "nivel_nombre": "Endémica",
+  "cv_pct": 76.95,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 1663,
+    "2022": 782,
+    "2023": 695,
+    "2024": 362,
+    "2025": 39
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982869",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc74"
+  },
+  "region": "PUNO",
+  "promedio_anual": 108.8,
+  "pico_historico": 267,
+  "nivel_nombre": "Esporádica",
+  "cv_pct": 97.03,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 51,
+    "2022": 25,
+    "2023": 267,
+    "2024": 201,
+    "2025": 0
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.982947",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc75"
+  },
+  "region": "ANCASH",
+  "promedio_anual": 6527.8,
+  "pico_historico": 18789,
+  "nivel_nombre": "Alta endemia",
+  "cv_pct": 114.74,
+  "reporting_confidence": "high",
+  "casos_por_anio": {
+    "2021": 28,
+    "2022": 2145,
+    "2023": 11658,
+    "2024": 18789,
+    "2025": 19
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983008",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc76"
+  },
+  "region": "APURIMAC",
+  "promedio_anual": 2.6,
+  "pico_historico": 11,
+  "nivel_nombre": "Esporádica",
+  "cv_pct": 164.26,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 11,
+    "2025": 2
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983061",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc77"
+  },
+  "region": "MOQUEGUA",
+  "promedio_anual": 0,
+  "pico_historico": 0,
+  "nivel_nombre": "Sin reporte",
+  "cv_pct": 0,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983103",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc78"
+  },
+  "region": "HUANCAVELICA",
+  "promedio_anual": 0,
+  "pico_historico": 0,
+  "nivel_nombre": "Sin reporte",
+  "cv_pct": 0,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983143",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc79"
+  },
+  "region": "AREQUIPA",
+  "promedio_anual": 5.6,
+  "pico_historico": 21,
+  "nivel_nombre": "Esporádica",
+  "cv_pct": 145.77,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 7,
+    "2022": 0,
+    "2023": 0,
+    "2024": 21,
+    "2025": 0
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983192",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d59be1b2e18069ebfc7a"
+  },
+  "region": "TACNA",
+  "promedio_anual": 0,
+  "pico_historico": 0,
+  "nivel_nombre": "Sin reporte",
+  "cv_pct": 0,
+  "reporting_confidence": "low",
+  "casos_por_anio": {
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+  },
+  "metadata": {
+    "fuente": "MINSA/DGE",
+    "fecha_ingesta": "2026-05-22T17:15:55.983237",
+    "capa_lakehouse": "gold"
+  }
+}]

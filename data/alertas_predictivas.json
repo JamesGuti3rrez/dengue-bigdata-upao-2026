@@ -1,0 +1,2404 @@
+[{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc7b"
+  },
+  "region": "AMAZONAS",
+  "anio": 2022,
+  "total_casos": 3575,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.4614,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.182,
+    "log_casos_lag1": 7.7706,
+    "early_season_ratio": 0.1564,
+    "nivel_endemico": 2,
+    "growth_rate": 0.5091
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754372",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc7c"
+  },
+  "region": "AMAZONAS",
+  "anio": 2023,
+  "total_casos": 3271,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.2008,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.0932,
+    "log_casos_lag1": 8.182,
+    "early_season_ratio": 0.384,
+    "nivel_endemico": 2,
+    "growth_rate": -0.085
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754446",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc7d"
+  },
+  "region": "AMAZONAS",
+  "anio": 2024,
+  "total_casos": 1517,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.3045,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.3251,
+    "log_casos_lag1": 8.0932,
+    "early_season_ratio": 0.4067,
+    "nivel_endemico": 2,
+    "growth_rate": -0.5362
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754499",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc7e"
+  },
+  "region": "AMAZONAS",
+  "anio": 2025,
+  "total_casos": 1983,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.1768,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.5929,
+    "log_casos_lag1": 7.3251,
+    "early_season_ratio": 0.472,
+    "nivel_endemico": 2,
+    "growth_rate": 0.3072
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754545",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc7f"
+  },
+  "region": "ANCASH",
+  "anio": 2022,
+  "total_casos": 2145,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.8822,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 7.6714,
+    "log_casos_lag1": 3.3673,
+    "early_season_ratio": 0.6793,
+    "nivel_endemico": 3,
+    "growth_rate": 75.6071
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754590",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc80"
+  },
+  "region": "ANCASH",
+  "anio": 2023,
+  "total_casos": 11658,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.3775,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 9.3638,
+    "log_casos_lag1": 7.6714,
+    "early_season_ratio": 0.0015,
+    "nivel_endemico": 3,
+    "growth_rate": 4.435
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754637",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc81"
+  },
+  "region": "ANCASH",
+  "anio": 2024,
+  "total_casos": 18789,
+  "nivel_alerta": "ROJO",
+  "IRR": 17.4425,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.8411,
+    "log_casos_lag1": 9.3638,
+    "early_season_ratio": 0.7724,
+    "nivel_endemico": 3,
+    "growth_rate": 0.6117
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754678",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc82"
+  },
+  "region": "ANCASH",
+  "anio": 2025,
+  "total_casos": 19,
+  "nivel_alerta": "VERDE",
+  "IRR": 5.2031,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 2.9957,
+    "log_casos_lag1": 9.8411,
+    "early_season_ratio": 0.7368,
+    "nivel_endemico": 3,
+    "growth_rate": -0.999
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754715",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc83"
+  },
+  "region": "APURIMAC",
+  "anio": 2022,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754749",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc84"
+  },
+  "region": "APURIMAC",
+  "anio": 2023,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754789",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc85"
+  },
+  "region": "APURIMAC",
+  "anio": 2024,
+  "total_casos": 11,
+  "nivel_alerta": "VERDE",
+  "IRR": 2.4849,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 2.4849,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": {
+      "$numberDouble": "Infinity"
+    }
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754844",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc86"
+  },
+  "region": "APURIMAC",
+  "anio": 2025,
+  "total_casos": 2,
+  "nivel_alerta": "VERDE",
+  "IRR": 2.1972,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 1.0986,
+    "log_casos_lag1": 2.4849,
+    "early_season_ratio": 1,
+    "nivel_endemico": 1,
+    "growth_rate": -0.8182
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754891",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc87"
+  },
+  "region": "AREQUIPA",
+  "anio": 2022,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 2.0794,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": -1
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754936",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc88"
+  },
+  "region": "AREQUIPA",
+  "anio": 2023,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.754975",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc89"
+  },
+  "region": "AREQUIPA",
+  "anio": 2024,
+  "total_casos": 21,
+  "nivel_alerta": "VERDE",
+  "IRR": 3.6798,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 3.091,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0.1905,
+    "nivel_endemico": 1,
+    "growth_rate": {
+      "$numberDouble": "Infinity"
+    }
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755011",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8a"
+  },
+  "region": "AREQUIPA",
+  "anio": 2025,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 3.091,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": -1
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755046",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8b"
+  },
+  "region": "AYACUCHO",
+  "anio": 2022,
+  "total_casos": 782,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.313,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.6631,
+    "log_casos_lag1": 7.417,
+    "early_season_ratio": 0.3977,
+    "nivel_endemico": 2,
+    "growth_rate": -0.5298
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755082",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8c"
+  },
+  "region": "AYACUCHO",
+  "anio": 2023,
+  "total_casos": 695,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.1053,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.5453,
+    "log_casos_lag1": 6.6631,
+    "early_season_ratio": 0.5439,
+    "nivel_endemico": 2,
+    "growth_rate": -0.1113
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755121",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8d"
+  },
+  "region": "AYACUCHO",
+  "anio": 2024,
+  "total_casos": 362,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.7928,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 5.8944,
+    "log_casos_lag1": 6.5453,
+    "early_season_ratio": 0.4917,
+    "nivel_endemico": 2,
+    "growth_rate": -0.4791
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755161",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8e"
+  },
+  "region": "AYACUCHO",
+  "anio": 2025,
+  "total_casos": 39,
+  "nivel_alerta": "VERDE",
+  "IRR": 5.486,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 3.6889,
+    "log_casos_lag1": 5.8944,
+    "early_season_ratio": 0.4872,
+    "nivel_endemico": 2,
+    "growth_rate": -0.8923
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755197",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc8f"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2022,
+  "total_casos": 3639,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.2264,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.1997,
+    "log_casos_lag1": 8.298,
+    "early_season_ratio": 0.4911,
+    "nivel_endemico": 2,
+    "growth_rate": -0.0936
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755232",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc90"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2023,
+  "total_casos": 7451,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.4866,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.9162,
+    "log_casos_lag1": 8.1997,
+    "early_season_ratio": 0.2883,
+    "nivel_endemico": 2,
+    "growth_rate": 1.0475
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755266",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc91"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2024,
+  "total_casos": 2850,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.8612,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.9554,
+    "log_casos_lag1": 8.9162,
+    "early_season_ratio": 0.3653,
+    "nivel_endemico": 2,
+    "growth_rate": -0.6175
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755302",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc92"
+  },
+  "region": "CAJAMARCA",
+  "anio": 2025,
+  "total_casos": 6304,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.9696,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.7491,
+    "log_casos_lag1": 7.9554,
+    "early_season_ratio": 0.4824,
+    "nivel_endemico": 2,
+    "growth_rate": 1.2119
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755337",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc93"
+  },
+  "region": "CALLAO",
+  "anio": 2022,
+  "total_casos": 8,
+  "nivel_alerta": "VERDE",
+  "IRR": 2.4719,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 2.1972,
+    "log_casos_lag1": 2.3026,
+    "early_season_ratio": 0.125,
+    "nivel_endemico": 2,
+    "growth_rate": -0.1111
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755383",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc94"
+  },
+  "region": "CALLAO",
+  "anio": 2023,
+  "total_casos": 2356,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.075,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 7.7651,
+    "log_casos_lag1": 2.1972,
+    "early_season_ratio": 0.0399,
+    "nivel_endemico": 2,
+    "growth_rate": 293.5
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755424",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc95"
+  },
+  "region": "CALLAO",
+  "anio": 2024,
+  "total_casos": 5756,
+  "nivel_alerta": "NARANJA",
+  "IRR": 13.8597,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.6582,
+    "log_casos_lag1": 7.7651,
+    "early_season_ratio": 0.6008,
+    "nivel_endemico": 2,
+    "growth_rate": 1.4431
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755462",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc96"
+  },
+  "region": "CALLAO",
+  "anio": 2025,
+  "total_casos": 86,
+  "nivel_alerta": "VERDE",
+  "IRR": 7.8932,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 4.4659,
+    "log_casos_lag1": 8.6582,
+    "early_season_ratio": 0.7674,
+    "nivel_endemico": 2,
+    "growth_rate": -0.9851
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755499",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc97"
+  },
+  "region": "CUSCO",
+  "anio": 2022,
+  "total_casos": 3687,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.2268,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.2128,
+    "log_casos_lag1": 7.5924,
+    "early_season_ratio": 0.4887,
+    "nivel_endemico": 2,
+    "growth_rate": 0.8602
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755535",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc98"
+  },
+  "region": "CUSCO",
+  "anio": 2023,
+  "total_casos": 2630,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.0043,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.8751,
+    "log_casos_lag1": 8.2128,
+    "early_season_ratio": 0.5243,
+    "nivel_endemico": 2,
+    "growth_rate": -0.2867
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755570",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc99"
+  },
+  "region": "CUSCO",
+  "anio": 2024,
+  "total_casos": 2104,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.7001,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.6521,
+    "log_casos_lag1": 7.8751,
+    "early_season_ratio": 0.6597,
+    "nivel_endemico": 2,
+    "growth_rate": -0.2
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755603",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9a"
+  },
+  "region": "CUSCO",
+  "anio": 2025,
+  "total_casos": 547,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.5374,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.3063,
+    "log_casos_lag1": 7.6521,
+    "early_season_ratio": 0.6709,
+    "nivel_endemico": 2,
+    "growth_rate": -0.74
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755639",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9b"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2022,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755671",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9c"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2023,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755703",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9d"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2024,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755734",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9e"
+  },
+  "region": "HUANCAVELICA",
+  "anio": 2025,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755767",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfc9f"
+  },
+  "region": "HUANUCO",
+  "anio": 2022,
+  "total_casos": 1580,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.2562,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.3658,
+    "log_casos_lag1": 7.9417,
+    "early_season_ratio": 0.3924,
+    "nivel_endemico": 2,
+    "growth_rate": -0.4379
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755801",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca0"
+  },
+  "region": "HUANUCO",
+  "anio": 2023,
+  "total_casos": 2298,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.7724,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.7402,
+    "log_casos_lag1": 7.3658,
+    "early_season_ratio": 0.6501,
+    "nivel_endemico": 2,
+    "growth_rate": 0.4544
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755833",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca1"
+  },
+  "region": "HUANUCO",
+  "anio": 2024,
+  "total_casos": 775,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.0496,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.6542,
+    "log_casos_lag1": 7.7402,
+    "early_season_ratio": 0.36,
+    "nivel_endemico": 2,
+    "growth_rate": -0.6628
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755866",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca2"
+  },
+  "region": "HUANUCO",
+  "anio": 2025,
+  "total_casos": 518,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.4485,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.2519,
+    "log_casos_lag1": 6.6542,
+    "early_season_ratio": 0.3514,
+    "nivel_endemico": 2,
+    "growth_rate": -0.3316
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755900",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca3"
+  },
+  "region": "ICA",
+  "anio": 2022,
+  "total_casos": 5084,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.4834,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.5341,
+    "log_casos_lag1": 8.345,
+    "early_season_ratio": 0.3456,
+    "nivel_endemico": 3,
+    "growth_rate": 0.2082
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755933",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca4"
+  },
+  "region": "ICA",
+  "anio": 2023,
+  "total_casos": 16889,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.2613,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 9.7345,
+    "log_casos_lag1": 8.5341,
+    "early_season_ratio": 0.1568,
+    "nivel_endemico": 3,
+    "growth_rate": 2.322
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755966",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca5"
+  },
+  "region": "ICA",
+  "anio": 2024,
+  "total_casos": 30407,
+  "nivel_alerta": "ROJO",
+  "IRR": 17.8021,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 10.3225,
+    "log_casos_lag1": 9.7345,
+    "early_season_ratio": 0.7246,
+    "nivel_endemico": 3,
+    "growth_rate": 0.8004
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.755998",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca6"
+  },
+  "region": "ICA",
+  "anio": 2025,
+  "total_casos": 512,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.3488,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.2403,
+    "log_casos_lag1": 10.3225,
+    "early_season_ratio": 0.3379,
+    "nivel_endemico": 3,
+    "growth_rate": -0.9832
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756032",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca7"
+  },
+  "region": "JUNIN",
+  "anio": 2022,
+  "total_casos": 4157,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.8304,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.3328,
+    "log_casos_lag1": 8.5352,
+    "early_season_ratio": 0.2997,
+    "nivel_endemico": 2,
+    "growth_rate": -0.1833
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756065",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca8"
+  },
+  "region": "JUNIN",
+  "anio": 2023,
+  "total_casos": 3580,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.2568,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.1834,
+    "log_casos_lag1": 8.3328,
+    "early_season_ratio": 0.4978,
+    "nivel_endemico": 2,
+    "growth_rate": -0.1388
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756097",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfca9"
+  },
+  "region": "JUNIN",
+  "anio": 2024,
+  "total_casos": 3331,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.1171,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.1113,
+    "log_casos_lag1": 8.1834,
+    "early_season_ratio": 0.4938,
+    "nivel_endemico": 2,
+    "growth_rate": -0.0696
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756129",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcaa"
+  },
+  "region": "JUNIN",
+  "anio": 2025,
+  "total_casos": 1687,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.3342,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.4313,
+    "log_casos_lag1": 8.1113,
+    "early_season_ratio": 0.5252,
+    "nivel_endemico": 2,
+    "growth_rate": -0.4935
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756161",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcab"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2022,
+  "total_casos": 162,
+  "nivel_alerta": "VERDE",
+  "IRR": 5.8484,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 5.0938,
+    "log_casos_lag1": 5.5722,
+    "early_season_ratio": 0.1481,
+    "nivel_endemico": 4,
+    "growth_rate": -0.3817
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756195",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcac"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2023,
+  "total_casos": 26502,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.4352,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 10.185,
+    "log_casos_lag1": 5.0938,
+    "early_season_ratio": 0.0246,
+    "nivel_endemico": 4,
+    "growth_rate": 162.5926
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756228",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcad"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2024,
+  "total_casos": 49931,
+  "nivel_alerta": "ROJO",
+  "IRR": 18.7621,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 10.8184,
+    "log_casos_lag1": 10.185,
+    "early_season_ratio": 0.7343,
+    "nivel_endemico": 4,
+    "growth_rate": 0.884
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756263",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcae"
+  },
+  "region": "LA LIBERTAD",
+  "anio": 2025,
+  "total_casos": 208,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.8354,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 5.3423,
+    "log_casos_lag1": 10.8184,
+    "early_season_ratio": 0.6538,
+    "nivel_endemico": 4,
+    "growth_rate": -0.9958
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756295",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcaf"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2022,
+  "total_casos": 2386,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.7677,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.7778,
+    "log_casos_lag1": 6.7382,
+    "early_season_ratio": 0.513,
+    "nivel_endemico": 3,
+    "growth_rate": 1.8304
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756327",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb0"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2023,
+  "total_casos": 31460,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.3095,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 10.3565,
+    "log_casos_lag1": 7.7778,
+    "early_season_ratio": 0.092,
+    "nivel_endemico": 3,
+    "growth_rate": 12.1852
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756360",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb1"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2024,
+  "total_casos": 9305,
+  "nivel_alerta": "NARANJA",
+  "IRR": 15.4955,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.1384,
+    "log_casos_lag1": 10.3565,
+    "early_season_ratio": 0.6956,
+    "nivel_endemico": 3,
+    "growth_rate": -0.7042
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756394",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb2"
+  },
+  "region": "LAMBAYEQUE",
+  "anio": 2025,
+  "total_casos": 678,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.0308,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.5206,
+    "log_casos_lag1": 9.1384,
+    "early_season_ratio": 0.385,
+    "nivel_endemico": 3,
+    "growth_rate": -0.9271
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756429",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb3"
+  },
+  "region": "LIMA",
+  "anio": 2022,
+  "total_casos": 938,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.7053,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.8448,
+    "log_casos_lag1": 7.0825,
+    "early_season_ratio": 0.4179,
+    "nivel_endemico": 4,
+    "growth_rate": -0.2118
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756463",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb4"
+  },
+  "region": "LIMA",
+  "anio": 2023,
+  "total_casos": 30735,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.9057,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 10.3332,
+    "log_casos_lag1": 6.8448,
+    "early_season_ratio": 0.0554,
+    "nivel_endemico": 4,
+    "growth_rate": 31.7665
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756497",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb5"
+  },
+  "region": "LIMA",
+  "anio": 2024,
+  "total_casos": 87864,
+  "nivel_alerta": "ROJO",
+  "IRR": 16.9662,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 11.3836,
+    "log_casos_lag1": 10.3332,
+    "early_season_ratio": 0.4904,
+    "nivel_endemico": 4,
+    "growth_rate": 1.8588
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756531",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb6"
+  },
+  "region": "LIMA",
+  "anio": 2025,
+  "total_casos": 1660,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.953,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.4152,
+    "log_casos_lag1": 11.3836,
+    "early_season_ratio": 0.4771,
+    "nivel_endemico": 4,
+    "growth_rate": -0.9811
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756565",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb7"
+  },
+  "region": "LORETO",
+  "anio": 2022,
+  "total_casos": 8926,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.8128,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.0968,
+    "log_casos_lag1": 8.5401,
+    "early_season_ratio": 0.2986,
+    "nivel_endemico": 3,
+    "growth_rate": 0.7451
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756598",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb8"
+  },
+  "region": "LORETO",
+  "anio": 2023,
+  "total_casos": 6582,
+  "nivel_alerta": "NARANJA",
+  "IRR": 14.5429,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.7922,
+    "log_casos_lag1": 9.0968,
+    "early_season_ratio": 0.6541,
+    "nivel_endemico": 3,
+    "growth_rate": -0.2626
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756630",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcb9"
+  },
+  "region": "LORETO",
+  "anio": 2024,
+  "total_casos": 7996,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.1931,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.9868,
+    "log_casos_lag1": 8.7922,
+    "early_season_ratio": 0.2455,
+    "nivel_endemico": 3,
+    "growth_rate": 0.2148
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756664",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcba"
+  },
+  "region": "LORETO",
+  "anio": 2025,
+  "total_casos": 6112,
+  "nivel_alerta": "NARANJA",
+  "IRR": 14.3425,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.7182,
+    "log_casos_lag1": 8.9868,
+    "early_season_ratio": 0.6451,
+    "nivel_endemico": 3,
+    "growth_rate": -0.2356
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756699",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcbb"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2022,
+  "total_casos": 3641,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.8849,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.2003,
+    "log_casos_lag1": 7.1959,
+    "early_season_ratio": 0.4493,
+    "nivel_endemico": 2,
+    "growth_rate": 1.7314
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756737",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcbc"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2023,
+  "total_casos": 1853,
+  "nivel_alerta": "NARANJA",
+  "IRR": 13.775,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.5251,
+    "log_casos_lag1": 8.2003,
+    "early_season_ratio": 0.8305,
+    "nivel_endemico": 2,
+    "growth_rate": -0.4911
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756772",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcbd"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2024,
+  "total_casos": 505,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.2967,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.2265,
+    "log_casos_lag1": 7.5251,
+    "early_season_ratio": 0.4931,
+    "nivel_endemico": 2,
+    "growth_rate": -0.7275
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756806",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcbe"
+  },
+  "region": "MADRE DE DIOS",
+  "anio": 2025,
+  "total_casos": 322,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.5947,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 5.7777,
+    "log_casos_lag1": 6.2265,
+    "early_season_ratio": 0.4876,
+    "nivel_endemico": 2,
+    "growth_rate": -0.3624
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756838",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcbf"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2022,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756870",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc0"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2023,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756903",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc1"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2024,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756937",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc2"
+  },
+  "region": "MOQUEGUA",
+  "anio": 2025,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.756970",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc3"
+  },
+  "region": "PASCO",
+  "anio": 2022,
+  "total_casos": 496,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.6397,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.2086,
+    "log_casos_lag1": 6.4249,
+    "early_season_ratio": 0.7137,
+    "nivel_endemico": 2,
+    "growth_rate": -0.1948
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757004",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc4"
+  },
+  "region": "PASCO",
+  "anio": 2023,
+  "total_casos": 1156,
+  "nivel_alerta": "VERDE",
+  "IRR": 7.8895,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.0536,
+    "log_casos_lag1": 6.2086,
+    "early_season_ratio": 0.1185,
+    "nivel_endemico": 2,
+    "growth_rate": 1.3306
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757036",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc5"
+  },
+  "region": "PASCO",
+  "anio": 2024,
+  "total_casos": 683,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.1121,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.528,
+    "log_casos_lag1": 7.0536,
+    "early_season_ratio": 0.549,
+    "nivel_endemico": 2,
+    "growth_rate": -0.4092
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757068",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc6"
+  },
+  "region": "PASCO",
+  "anio": 2025,
+  "total_casos": 101,
+  "nivel_alerta": "VERDE",
+  "IRR": 6.1361,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 4.625,
+    "log_casos_lag1": 6.528,
+    "early_season_ratio": 0.3267,
+    "nivel_endemico": 2,
+    "growth_rate": -0.8521
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757101",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc7"
+  },
+  "region": "PIURA",
+  "anio": 2022,
+  "total_casos": 12150,
+  "nivel_alerta": "NARANJA",
+  "IRR": 13.7176,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.4052,
+    "log_casos_lag1": 8.3121,
+    "early_season_ratio": 0.4585,
+    "nivel_endemico": 4,
+    "growth_rate": 1.9838
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757134",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc8"
+  },
+  "region": "PIURA",
+  "anio": 2023,
+  "total_casos": 79304,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.6728,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 11.2811,
+    "log_casos_lag1": 9.4052,
+    "early_season_ratio": 0.1234,
+    "nivel_endemico": 4,
+    "growth_rate": 5.5271
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757167",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcc9"
+  },
+  "region": "PIURA",
+  "anio": 2024,
+  "total_casos": 32246,
+  "nivel_alerta": "ROJO",
+  "IRR": 16.9558,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 10.3812,
+    "log_casos_lag1": 11.2811,
+    "early_season_ratio": 0.6333,
+    "nivel_endemico": 4,
+    "growth_rate": -0.5934
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757199",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcca"
+  },
+  "region": "PIURA",
+  "anio": 2025,
+  "total_casos": 1117,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.3616,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 7.0193,
+    "log_casos_lag1": 10.3812,
+    "early_season_ratio": 0.6186,
+    "nivel_endemico": 4,
+    "growth_rate": -0.9654
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757232",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfccb"
+  },
+  "region": "PUNO",
+  "anio": 2022,
+  "total_casos": 25,
+  "nivel_alerta": "VERDE",
+  "IRR": 4.822,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 3.2581,
+    "log_casos_lag1": 3.9512,
+    "early_season_ratio": 0.48,
+    "nivel_endemico": 1,
+    "growth_rate": -0.5098
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757266",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfccc"
+  },
+  "region": "PUNO",
+  "anio": 2023,
+  "total_casos": 267,
+  "nivel_alerta": "VERDE",
+  "IRR": 7.685,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 5.591,
+    "log_casos_lag1": 3.2581,
+    "early_season_ratio": 0.3745,
+    "nivel_endemico": 1,
+    "growth_rate": 9.68
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757299",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfccd"
+  },
+  "region": "PUNO",
+  "anio": 2024,
+  "total_casos": 201,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.9827,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 5.3083,
+    "log_casos_lag1": 5.591,
+    "early_season_ratio": 0.8806,
+    "nivel_endemico": 1,
+    "growth_rate": -0.2472
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757332",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcce"
+  },
+  "region": "PUNO",
+  "anio": 2025,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 5.3083,
+    "early_season_ratio": 0,
+    "nivel_endemico": 1,
+    "growth_rate": -1
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757374",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfccf"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2022,
+  "total_casos": 4270,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.3667,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.3596,
+    "log_casos_lag1": 8.4191,
+    "early_season_ratio": 0.3597,
+    "nivel_endemico": 3,
+    "growth_rate": -0.0578
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757414",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd0"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2023,
+  "total_casos": 6890,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 11.8575,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.838,
+    "log_casos_lag1": 8.3596,
+    "early_season_ratio": 0.3417,
+    "nivel_endemico": 3,
+    "growth_rate": 0.6136
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757448",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd1"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2024,
+  "total_casos": 10870,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.147,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.2939,
+    "log_casos_lag1": 8.838,
+    "early_season_ratio": 0.307,
+    "nivel_endemico": 3,
+    "growth_rate": 0.5776
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757482",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd2"
+  },
+  "region": "SAN MARTIN",
+  "anio": 2025,
+  "total_casos": 11867,
+  "nivel_alerta": "NARANJA",
+  "IRR": 14.7179,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.3816,
+    "log_casos_lag1": 9.2939,
+    "early_season_ratio": 0.5688,
+    "nivel_endemico": 3,
+    "growth_rate": 0.0917
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757517",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd3"
+  },
+  "region": "TACNA",
+  "anio": 2022,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757551",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd4"
+  },
+  "region": "TACNA",
+  "anio": 2023,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757593",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd5"
+  },
+  "region": "TACNA",
+  "anio": 2024,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757628",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd6"
+  },
+  "region": "TACNA",
+  "anio": 2025,
+  "total_casos": 0,
+  "nivel_alerta": "VERDE",
+  "IRR": 0,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 0,
+    "log_casos_lag1": 0,
+    "early_season_ratio": 0,
+    "nivel_endemico": 0,
+    "growth_rate": null
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757662",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd7"
+  },
+  "region": "TUMBES",
+  "anio": 2022,
+  "total_casos": 723,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.4737,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.5848,
+    "log_casos_lag1": 7.2834,
+    "early_season_ratio": 0.5906,
+    "nivel_endemico": 2,
+    "growth_rate": -0.5031
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757697",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd8"
+  },
+  "region": "TUMBES",
+  "anio": 2023,
+  "total_casos": 12890,
+  "nivel_alerta": "VERDE",
+  "IRR": 9.8916,
+  "brote_explosivo": true,
+  "features_ml": {
+    "log_casos": 9.4643,
+    "log_casos_lag1": 6.5848,
+    "early_season_ratio": 0.0452,
+    "nivel_endemico": 2,
+    "growth_rate": 16.8285
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757732",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcd9"
+  },
+  "region": "TUMBES",
+  "anio": 2024,
+  "total_casos": 5267,
+  "nivel_alerta": "NARANJA",
+  "IRR": 13.657,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.5694,
+    "log_casos_lag1": 9.4643,
+    "early_season_ratio": 0.5937,
+    "nivel_endemico": 2,
+    "growth_rate": -0.5914
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757766",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcda"
+  },
+  "region": "TUMBES",
+  "anio": 2025,
+  "total_casos": 1061,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.3238,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.9679,
+    "log_casos_lag1": 8.5694,
+    "early_season_ratio": 0.4816,
+    "nivel_endemico": 2,
+    "growth_rate": -0.7986
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757801",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcdb"
+  },
+  "region": "UCAYALI",
+  "anio": 2022,
+  "total_casos": 4842,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 12.1093,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 8.4853,
+    "log_casos_lag1": 8.0523,
+    "early_season_ratio": 0.4271,
+    "nivel_endemico": 2,
+    "growth_rate": 0.542
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757835",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcdc"
+  },
+  "region": "UCAYALI",
+  "anio": 2023,
+  "total_casos": 8174,
+  "nivel_alerta": "NARANJA",
+  "IRR": 14.3487,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 9.0088,
+    "log_casos_lag1": 8.4853,
+    "early_season_ratio": 0.5927,
+    "nivel_endemico": 2,
+    "growth_rate": 0.6881
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757868",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcdd"
+  },
+  "region": "UCAYALI",
+  "anio": 2024,
+  "total_casos": 740,
+  "nivel_alerta": "AMARILLO",
+  "IRR": 10.1352,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.608,
+    "log_casos_lag1": 9.0088,
+    "early_season_ratio": 0.5338,
+    "nivel_endemico": 2,
+    "growth_rate": -0.9095
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757900",
+    "capa_lakehouse": "gold"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d5c2e1b2e18069ebfcde"
+  },
+  "region": "UCAYALI",
+  "anio": 2025,
+  "total_casos": 1029,
+  "nivel_alerta": "VERDE",
+  "IRR": 8.3733,
+  "brote_explosivo": false,
+  "features_ml": {
+    "log_casos": 6.9373,
+    "log_casos_lag1": 6.608,
+    "early_season_ratio": 0.207,
+    "nivel_endemico": 2,
+    "growth_rate": 0.3905
+  },
+  "metadata": {
+    "modelo": "XGBoost + Random Forest",
+    "r2_score": 0.9,
+    "fecha_prediccion": "2026-05-22T17:16:34.757941",
+    "capa_lakehouse": "gold"
+  }
+}]

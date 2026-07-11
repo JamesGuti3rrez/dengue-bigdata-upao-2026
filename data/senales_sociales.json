@@ -1,0 +1,272 @@
+[{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfce9"
+  },
+  "region": "LIMA",
+  "distrito": "San Isidro",
+  "texto": "Llevo 3 dias con fiebre alta y dolor en los huesos, el medico dice que puede ser dengue",
+  "sintomas": [
+    "fiebre",
+    "dolor_oseo"
+  ],
+  "score_nlp": 92,
+  "tipo": "caso_personal",
+  "tweet_id": "TW2024000",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684762",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcea"
+  },
+  "region": "LIMA",
+  "distrito": "Miraflores",
+  "texto": "Mi vecino tiene dengue confirmado, mucho cuidado con los zancudos en la zona",
+  "sintomas": [
+    "dengue_confirmado"
+  ],
+  "score_nlp": 78,
+  "tipo": "caso_cercano",
+  "tweet_id": "TW2024001",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684771",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfceb"
+  },
+  "region": "PIURA",
+  "distrito": "Piura",
+  "texto": "Terrible brote de dengue en Piura, los hospitales estan llenos",
+  "sintomas": [
+    "brote"
+  ],
+  "score_nlp": 85,
+  "tipo": "informativo",
+  "tweet_id": "TW2024002",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684773",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcec"
+  },
+  "region": "PIURA",
+  "distrito": "Sullana",
+  "texto": "Fiebre de 39 grados, dolor de cabeza y manchas rojas en la piel desde ayer",
+  "sintomas": [
+    "fiebre",
+    "cefalea",
+    "exantema"
+  ],
+  "score_nlp": 95,
+  "tipo": "caso_personal",
+  "tweet_id": "TW2024003",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684774",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfced"
+  },
+  "region": "LA LIBERTAD",
+  "distrito": "Trujillo",
+  "texto": "Tres miembros de mi familia con sintomas de dengue esta semana en Trujillo",
+  "sintomas": [
+    "fiebre",
+    "mialgia"
+  ],
+  "score_nlp": 88,
+  "tipo": "caso_cercano",
+  "tweet_id": "TW2024004",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684776",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcee"
+  },
+  "region": "LA LIBERTAD",
+  "distrito": "Trujillo",
+  "texto": "El MINSA reporta aumento de casos de dengue en La Libertad",
+  "sintomas": [],
+  "score_nlp": 40,
+  "tipo": "noticioso",
+  "tweet_id": "TW2024005",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684777",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcef"
+  },
+  "region": "ICA",
+  "distrito": "Ica",
+  "texto": "Mucho cuidado con el dengue en Ica, fumiguen sus casas",
+  "sintomas": [],
+  "score_nlp": 35,
+  "tipo": "preventivo",
+  "tweet_id": "TW2024006",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684778",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcf0"
+  },
+  "region": "SAN MARTIN",
+  "distrito": "Tarapoto",
+  "texto": "Dolor detras de los ojos, fiebre y cansancio extremo, puede ser dengue?",
+  "sintomas": [
+    "fiebre",
+    "dolor_retroocular",
+    "astenia"
+  ],
+  "score_nlp": 96,
+  "tipo": "caso_personal",
+  "tweet_id": "TW2024007",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684779",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcf1"
+  },
+  "region": "LORETO",
+  "distrito": "Iquitos",
+  "texto": "Zancudos por todos lados en Iquitos, temporada de dengue empezando fuerte",
+  "sintomas": [],
+  "score_nlp": 55,
+  "tipo": "informativo",
+  "tweet_id": "TW2024008",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684780",
+    "capa_lakehouse": "bronze"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a10d639e1b2e18069ebfcf2"
+  },
+  "region": "ANCASH",
+  "distrito": "Chimbote",
+  "texto": "Fiebre alta con escalofrios y vomitos desde hace dos dias en Chimbote",
+  "sintomas": [
+    "fiebre",
+    "escalofrios",
+    "vomitos"
+  ],
+  "score_nlp": 89,
+  "tipo": "caso_personal",
+  "tweet_id": "TW2024009",
+  "anio": 2024,
+  "semana_epi": 15,
+  "geolocalizacion": {
+    "metodo": "texto_inferido",
+    "confianza": "media"
+  },
+  "metadata": {
+    "fuente": "Twitter/X API v2",
+    "procesado_nlp": true,
+    "modelo_nlp": "spaCy es_core_news_lg",
+    "fecha_ingesta": "2026-05-22T17:18:33.684782",
+    "capa_lakehouse": "bronze"
+  }
+}]
